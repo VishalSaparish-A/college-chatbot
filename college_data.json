@@ -1,0 +1,115 @@
+{
+  "college": {
+    "name": "ABC Engineering College",
+    "admission_phone": "+91 98765 43210",
+    "admission_email": "admissions@abccollege.edu",
+    "admission_hours": "Mon-Sat, 9:00 AM - 5:00 PM",
+    "website": "www.abccollege.edu"
+  },
+
+  "suggested_questions": [
+    "Where is the college located?",
+    "Which courses do you offer?",
+    "What is the eligibility for B.E.?",
+    "How do I apply?",
+    "What documents are required?",
+    "What are the fees?",
+    "Are scholarships available?",
+    "Is hostel available?",
+    "Tell me about placements",
+    "How can I contact the admission office?"
+  ],
+
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "good evening", "anyone there", "how are you", "what is your name", "are you a bot"],
+      "answer": "Hello! 👋 Welcome to ABC Engineering College. I can help you with courses, admissions, fees, hostel, placements and more. What would you like to know?"
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you", "ok thanks", "great help", "bye", "goodbye"],
+      "answer": "You're welcome! 😊 All the best for your future. Feel free to ask if you have more questions."
+    },
+    {
+      "tag": "about_college",
+      "patterns": ["tell me about the college", "about your college", "college information", "what is this college", "is the college approved", "affiliation", "is it autonomous", "naac accreditation", "college ranking", "when was the college established"],
+      "answer": "ABC Engineering College was established in 2001. It is approved by AICTE, affiliated to Anna University and accredited by NAAC with 'A' grade. (Replace with your real details.)"
+    },
+    {
+      "tag": "location",
+      "patterns": ["where is the college", "where is the college located", "college location", "college address", "how to reach college", "nearest railway station", "nearest bus stop", "nearest airport", "college map"],
+      "answer": "📍 ABC Engineering College, Main Road, Chennai - 600000.\nNearest railway station: 3 km.\nNearest bus stop: College Gate (all major buses stop here)."
+    },
+    {
+      "tag": "courses",
+      "patterns": ["what courses do you offer", "which courses do you offer", "available courses", "list of courses", "undergraduate courses", "which degrees are available", "do you have btech", "be courses", "arts and science courses", "do you have cse", "do you have ai and ml", "branches available", "do you offer mba", "postgraduate courses", "diploma courses", "which course has the best scope", "difference between cse and it", "can i change my branch after joining", "is there a dual degree or add-on course"],
+      "answer": "🎓 Undergraduate courses:\n• B.E. Computer Science & Engineering\n• B.E. CSE (AI & ML)\n• B.E. Electronics & Communication\n• B.E. Mechanical Engineering\n• B.Tech Information Technology\n• B.Sc Computer Science\n• B.Com / BBA\n\nPostgraduate: M.E., MBA, MCA.\nBranch change is possible after the first year, subject to rules and seat availability."
+    },
+    {
+      "tag": "eligibility",
+      "patterns": ["eligibility criteria", "who can apply", "minimum marks required", "cutoff marks", "what is the cutoff", "cutoff for cse", "cutoff for engineering", "eligibility for be", "what is the eligibility for b.e.", "eligibility for btech", "eligibility for arts and science", "can i join after 12th", "which subjects needed in 12th", "is maths compulsory", "can biology students join engineering", "vocational students eligible", "diploma students lateral entry", "can cbse icse state board students apply", "is there a gap year restriction", "can nri or foreign students apply"],
+      "answer": "✅ Eligibility:\n• B.E./B.Tech: Passed 12th with Physics, Chemistry and Maths, minimum 50% overall.\n• B.Sc / B.Com / BBA: Passed 12th in any stream, minimum 45%.\n• Lateral entry: Diploma holders can join directly in the 2nd year.\n• Students from CBSE, ICSE and State boards are all welcome."
+    },
+    {
+      "tag": "admission_process",
+      "patterns": ["how to apply", "how do i apply", "admission procedure", "application process", "how to get admission", "how to join", "application form", "online application", "last date to apply", "when does admission start", "admission dates", "counselling process", "tnea", "management quota", "direct admission", "entrance exam required", "is there an entrance test or interview", "do you accept jee or tnea scores"],
+      "answer": "📝 Admission process:\n1. Fill the online application form on our website.\n2. Upload the required documents.\n3. Pay the application fee.\n4. Attend counselling / verification.\n5. Pay the fees and confirm your seat.\n\nSeats are filled through government counselling (TNEA) and management quota."
+    },
+    {
+      "tag": "documents",
+      "patterns": ["documents required", "what documents are required", "what documents to bring", "required certificates", "list of documents", "do i need transfer certificate", "original certificates needed", "photos required", "community certificate needed"],
+      "answer": "📄 Documents required:\n• 10th and 12th mark sheets\n• Transfer Certificate (TC)\n• Community certificate\n• Aadhaar card\n• 6 passport-size photos\n• Migration certificate (for other boards)\n• First-graduate certificate (if applicable)"
+    },
+    {
+      "tag": "fees",
+      "patterns": ["fees structure", "what are the fees", "how much is the fee", "course fees", "tuition fee", "what is the cost", "total fees for 4 years", "can i pay in installments", "is there donation", "capitation fee", "fee payment mode", "refund policy", "exam fees", "is there a caution deposit", "are there hidden charges", "what if i discontinue will fees be refunded"],
+      "answer": "💰 Approximate annual tuition fees:\n• B.E./B.Tech: ₹85,000\n• B.Sc / B.Com / BBA: ₹35,000\n\nFees can be paid in 2 installments. There is no capitation fee and no hidden charges. (Replace with real amounts.)"
+    },
+    {
+      "tag": "scholarship",
+      "patterns": ["scholarships available", "are scholarships available", "do you give scholarship", "fee concession", "merit scholarship", "government scholarship", "sports quota", "first graduate scholarship", "financial aid", "education loan", "bank loan help", "sc st scholarship", "bc mbc scholarship"],
+      "answer": "🏆 Scholarships:\n• Merit scholarship for top scorers (up to 50% fee waiver)\n• Government scholarships (SC/ST/BC/MBC, First Graduate)\n• Sports quota concession\n• Education loan assistance with partner banks"
+    },
+    {
+      "tag": "hostel",
+      "patterns": ["is hostel available", "hostel facilities", "hostel fees", "boys hostel", "girls hostel", "hostel food", "hostel rules", "room sharing", "wifi in hostel", "hostel security", "mess facility", "veg and non veg food", "what is the hostel curfew time", "can parents visit the hostel", "are mobile phones allowed in hostel"],
+      "answer": "🏠 Separate hostels for boys and girls with Wi-Fi, 24x7 security and warden, laundry and a mess (veg & non-veg). Rooms are 2 or 3 sharing. Hostel fee is about ₹60,000 per year including food. Parents can visit on weekends."
+    },
+    {
+      "tag": "transport",
+      "patterns": ["bus facility", "transportation", "college bus", "bus fees", "bus routes", "pickup points", "is bus available from my area", "day scholar transport"],
+      "answer": "🚌 College buses run from major areas of the city. Bus fee is around ₹25,000 per year depending on the route. Contact the admission office for route details."
+    },
+    {
+      "tag": "placements",
+      "patterns": ["placement details", "tell me about placements", "placement records", "which companies visit", "highest package", "average package", "placement percentage", "is placement good", "campus recruitment", "training for placement", "aptitude training", "is there a placement guarantee", "core company placements"],
+      "answer": "💼 Placements:\n• 90%+ students placed in recent years\n• Highest package: ₹12 LPA, Average: ₹4.5 LPA\n• Top recruiters: TCS, Infosys, Wipro, Zoho, Cognizant\n• Free aptitude, coding and interview training from 2nd year."
+    },
+    {
+      "tag": "internship",
+      "patterns": ["internship details", "do you provide internships", "industrial training", "industry visits", "mini projects", "final year project", "industry collaboration", "mou with companies"],
+      "answer": "🧑‍💻 Students do internships and industrial training with partner companies. We also have industry MoUs, workshops, hackathons and project-based learning."
+    },
+    {
+      "tag": "facilities",
+      "patterns": ["campus facilities", "library", "labs available", "sports facilities", "gym", "canteen", "wifi in campus", "auditorium", "medical facility", "ragging policy", "is campus safe", "cctv", "are laptops compulsory", "dress code or uniform"],
+      "answer": "🏫 Facilities: modern labs, central library with e-journals, Wi-Fi campus, sports grounds, gym, canteen, auditorium, medical room and CCTV security. We follow a strict anti-ragging policy. Laptops are not compulsory; a dress code is followed on weekdays."
+    },
+    {
+      "tag": "extracurricular",
+      "patterns": ["extracurricular activities", "clubs", "student clubs", "cultural events", "sports teams", "nss ncc", "technical symposium", "college fest", "coding club", "student activities"],
+      "answer": "🎭 Students can join technical clubs, coding clubs, NSS, NCC, sports teams, music and dance groups. We conduct an annual cultural fest and technical symposium."
+    },
+    {
+      "tag": "faculty_academics",
+      "patterns": ["how are the faculty", "teaching quality", "faculty qualification", "student to teacher ratio", "class timings", "academic calendar", "semester system", "attendance requirement", "mentor system", "higher studies support", "how will parents know about progress"],
+      "answer": "👩‍🏫 Our faculty are highly qualified (many with Ph.D.). Every student gets a mentor. Classes run 9:00 AM - 4:00 PM, Monday to Friday. Minimum 75% attendance is required. Parents receive attendance and progress reports every semester."
+    },
+    {
+      "tag": "contact",
+      "patterns": ["contact details", "how can i contact the admission office", "admission office contact", "phone number", "email id", "how to contact", "office timings", "website", "talk to someone", "call admission office", "campus visit", "can i visit the college"],
+      "answer": "📞 Admission Office\nPhone: +91 98765 43210\nEmail: admissions@abccollege.edu\nTimings: Mon-Sat, 9:00 AM - 5:00 PM\nWebsite: www.abccollege.edu\nCampus visits are welcome during office hours."
+    }
+  ]
+}
