@@ -13,7 +13,7 @@ A simple chatbot that helps students who have completed 12th standard clear thei
 - Polite fallback with admission office contact when the bot doesn't know the answer
 - All college information is stored in one JSON file, so it is easy to update
 
-## 🧠 How It Works
+##  How It Works
 
 1. The student's question is cleaned (lowercase, punctuation and common words removed) and spelling mistakes are corrected.
 2. It is converted into numbers using **TF-IDF**.
@@ -21,11 +21,11 @@ A simple chatbot that helps students who have completed 12th standard clear thei
 4. A **word-coverage check** lowers the score when most words in the question are unknown to the bot.
 5. If the final score is at least 0.30, the stored answer is shown. Otherwise, the bot says it doesn't know and shows the admission office contact.
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 Python, Flask, scikit-learn (TF-IDF, cosine similarity), HTML, CSS, JavaScript, JSON
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 college-chatbot/
@@ -44,7 +44,7 @@ college-chatbot/
     └── script.js             # Sends questions and shows replies
 ```
 
-## 🚀 How to Run
+##  How to Run
 
 1. Click the green **Code** button, then **Download ZIP**. Extract it and open the folder in VS Code.
 2. Open a terminal in the project folder and run:
@@ -56,7 +56,7 @@ python app.py
 ```
 3. Open `http://127.0.0.1:5000` in your browser.
 
-## 🧪 Testing
+##  Testing
 
 Run `python evaluate_realistic.py` and `python evaluate_fresh.py`.
 
@@ -76,20 +76,20 @@ Before spelling correction and the coverage check, the realistic set had 16 wron
 The bot now prefers to refuse and share the admission office contact instead of giving a wrong answer.
 Both test sets are small and were written by the author, so they show the bot's behaviour, not real-world accuracy.
 
-## ✏️ Updating College Information
+##  Updating College Information
 
 1. Open `data/college_data.json`.
 2. Edit the answers, contact details or suggested questions.
 3. To help the bot understand a new way of asking, add it to that topic's `patterns` list.
 4. Restart the app with `python app.py`.
 
-## ⚠️ Limitations
+##  Limitations
 
 - It matches words, not meaning (for example, "can I stay on campus?" may not match the hostel topic).
 - It refuses many indirect questions that use words it has not seen.
 - If a message asks two things at once, only the best-matching topic is answered.
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 - More example questions for indirect wording
 - Sentence embeddings for meaning-based matching
@@ -97,7 +97,7 @@ Both test sets are small and were written by the author, so they show the bot's 
 - Logging unanswered questions
 - Deployment online
 
-## 👤 Author
+##  Author
 
 Vishal Saparish A
 
